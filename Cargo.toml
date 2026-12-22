@@ -1,0 +1,11 @@
+[package]
+name = "twice"
+version = "0.1.0"
+edition = "2021"
+description = "Re-run a published claim before you believe it"
+license = "MIT"
+repository = "https://github.com/phanindrasai27/twice"
+
+[dependencies]
+serde_json = "1"
+libc = "0.2"

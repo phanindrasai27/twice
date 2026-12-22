@@ -1,0 +1,9 @@
+{
+  "name": "example-stable",
+  "command": "python3 run.py",
+  "tasks": 20,
+  "claimed": 14,
+  "repeats": 5,
+  "timeout_secs": 60,
+  "memory_mb": 512
+}

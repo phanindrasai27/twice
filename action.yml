@@ -1,0 +1,31 @@
+name: twice
+description: Re-run a trusted evaluation bundle and check whether its score repeats
+inputs:
+  bundle:
+    description: Path to the claim bundle directory
+    required: true
+  repeats:
+    description: Number of reruns
+    required: false
+    default: '5'
+runs:
+  using: composite
+  steps:
+    - name: Build twice
+      shell: bash
+      run: cargo build --locked --release --manifest-path "$GITHUB_ACTION_PATH/Cargo.toml"
+    - name: Check the claim
+      shell: bash
+      env:
+        TWICE_ACTION_BUNDLE: ${{ inputs.bundle }}
+        TWICE_ACTION_REPEATS: ${{ inputs.repeats }}
+      run: |
+        if [[ ! "$TWICE_ACTION_REPEATS" =~ ^[1-9][0-9]*$ ]]; then
+          printf '%s\n' 'repeats must be a positive integer' >&2
+          exit 3
+        fi
+        case "$TWICE_ACTION_BUNDLE" in
+          /*) bundle_path=$TWICE_ACTION_BUNDLE ;;
+          *) bundle_path=$PWD/$TWICE_ACTION_BUNDLE ;;
+        esac
+        "$GITHUB_ACTION_PATH/target/release/twice" check "$bundle_path" --repeats "$TWICE_ACTION_REPEATS"

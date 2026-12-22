@@ -1,0 +1,188 @@
+{
+  "bundle": "example-underpowered",
+  "bundle_hash": "fnv1a64:06474c011a4aaf14",
+  "claim": {
+    "claimed": 14.0,
+    "command": "python3 run.py",
+    "repeats": 2,
+    "tasks": 20
+  },
+  "generated_at_unix": 1797964333,
+  "report_hash": "fnv1a64:de43737cf2b6ee56",
+  "runs": [
+    {
+      "duration_ms": 27,
+      "error": null,
+      "exit": 0,
+      "index": 0,
+      "passed": 14,
+      "total": 20
+    },
+    {
+      "duration_ms": 116,
+      "error": null,
+      "exit": 0,
+      "index": 1,
+      "passed": 14,
+      "total": 20
+    }
+  ],
+  "schema": 1,
+  "stats": {
+    "ci_high": 14.0,
+    "ci_low": 14.0,
+    "mean": 14.0,
+    "noise_band": 0.0,
+    "pooled": 0.7,
+    "sd": 0.0,
+    "se": 0.0,
+    "unstable_tasks": 0,
+    "wilson_high": 0.8192532908430471,
+    "wilson_low": 0.545696893456796
+  },
+  "tasks": [
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t01"
+    },
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t02"
+    },
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t03"
+    },
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t04"
+    },
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t05"
+    },
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t06"
+    },
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t07"
+    },
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t08"
+    },
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t09"
+    },
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t10"
+    },
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t11"
+    },
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t12"
+    },
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t13"
+    },
+    {
+      "runs": [
+        true,
+        true
+      ],
+      "task": "t14"
+    },
+    {
+      "runs": [
+        false,
+        false
+      ],
+      "task": "t15"
+    },
+    {
+      "runs": [
+        false,
+        false
+      ],
+      "task": "t16"
+    },
+    {
+      "runs": [
+        false,
+        false
+      ],
+      "task": "t17"
+    },
+    {
+      "runs": [
+        false,
+        false
+      ],
+      "task": "t18"
+    },
+    {
+      "runs": [
+        false,
+        false
+      ],
+      "task": "t19"
+    },
+    {
+      "runs": [
+        false,
+        false
+      ],
+      "task": "t20"
+    }
+  ],
+  "tool": "twice/0.1.0",
+  "verdict": "underpowered",
+  "verdict_reason": "2 repeats is below the minimum of 3"
+}

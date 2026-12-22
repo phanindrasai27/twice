@@ -1,0 +1,26 @@
+name: Tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Test release candidate
+        run: cargo test --locked
+      - name: Check the composite action
+        uses: ./
+        with:
+          bundle: examples/stable
+      - name: Prepare a bundle with a terminal newline in its path
+        shell: bash
+        run: cp -R -- examples/stable $'action path\n'
+      - name: Check the composite action preserves the path
+        uses: ./
+        with:
+          bundle: |
+            action path
